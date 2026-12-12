@@ -1,832 +1,432 @@
 <template>
-  <div class="bg-neutral-50 text-neutral-800 dark:bg-neutral-950 dark:text-neutral-100 overflow-x-hidden">
+  <div class="pf">
+    <a class="skip" href="#contenido">Saltar al contenido</a>
 
-    <!-- Navbar -->
-    <header class="sticky top-0 z-50 backdrop-blur supports-[backdrop-filter]:bg-white/60 bg-white/70 dark:bg-neutral-900/70 border-b border-neutral-200/60 dark:border-neutral-800">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-        <a href="#" class="font-extrabold tracking-tight text-xl">FA<span class="text-brand-600">.</span></a>
-        <nav class="hidden md:flex items-center gap-6 text-sm font-medium">
-          <a href="#inicio" class="hover:text-brand-600 transition-colors duration-200">Inicio</a>
-          <a href="#sobre-mi" class="hover:text-brand-600 transition-colors duration-200">Sobre mí</a>
-          <a href="#experiencia" class="hover:text-brand-600 transition-colors duration-200">Experiencia</a>
-          <a href="#proyectos" class="hover:text-brand-600 transition-colors duration-200">Proyectos</a>
-          <a href="#habilidades" class="hover:text-brand-600 transition-colors duration-200">Habilidades</a>
-          <a href="#contacto" class="hover:text-brand-600 transition-colors duration-200">Contacto</a>
-        </nav>
-        <div class="flex items-center gap-2">
-          <button
-            class="md:hidden inline-flex items-center justify-center w-10 h-10"
-            aria-label="Abrir menú"
-            onclick="document.getElementById('mnav').classList.toggle('hidden')"
-          >
-            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/>
-            </svg>
-          </button>
-        </div>
-      </div>
-      <div id="mnav" class="md:hidden hidden border-t border-neutral-200 dark:border-neutral-800">
-        <nav class="mx-auto max-w-6xl px-4 py-3 grid gap-2 text-sm">
-          <a href="#inicio" class="py-2">Inicio</a>
-          <a href="#sobre-mi" class="py-2">Sobre mí</a>
-          <a href="#experiencia" class="py-2">Experiencia</a>
-          <a href="#proyectos" class="py-2">Proyectos</a>
-          <a href="#habilidades" class="py-2">Habilidades</a>
-          <a href="#contacto" class="py-2">Contacto</a>
+    <header class="nav">
+      <div class="wrap nav__inner">
+        <a href="#inicio" class="nav__name">Fernando Arratia</a>
+        <nav aria-label="Secciones">
+          <a href="#experiencia">Experiencia</a>
+          <a href="#stack">Stack</a>
+          <a href="#contacto">Contacto</a>
         </nav>
       </div>
     </header>
 
-    <!-- Hero -->
-    <section id="inicio" class="relative min-h-screen flex items-center">
-      <!-- Animated blobs -->
-      <div class="absolute inset-0 overflow-hidden pointer-events-none">
-        <div class="blob blob-1"></div>
-        <div class="blob blob-2"></div>
-        <div class="blob blob-3"></div>
-      </div>
-
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-16 sm:py-24 relative z-10 w-full">
-        <div class="grid md:grid-cols-2 gap-10 items-center">
-          <div>
-            <span class="availability-badge">✦ Disponible para proyectos</span>
-            <h1 class="hero-title mt-4 text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight leading-tight">
-              Fernando<br>
-              <span class="text-gradient">Daniel Arratia</span>
-            </h1>
-            <p class="hero-subtitle mt-4 text-lg sm:text-xl text-neutral-600 dark:text-neutral-300 font-medium min-h-[1.75rem]">
-              <span>{{ displayedText }}</span><span class="cursor">|</span>
-            </p>
-            <p class="hero-desc mt-4 text-neutral-700 dark:text-neutral-300 leading-relaxed">
-              +4 años construyendo productos web escalables. Experiencia con NestJS, Laravel, Python/Django, PostgreSQL y Docker. Enfoque en rendimiento, accesibilidad y DX.
-            </p>
-            <div class="hero-actions mt-6 flex flex-wrap items-center gap-3">
-              <a href="#contacto" class="btn-primary">Contactar</a>
-              <a href="#proyectos" class="btn-secondary">Ver proyectos</a>
-            </div>
-            <div class="hero-location mt-6 text-sm text-neutral-600 dark:text-neutral-400 flex flex-wrap gap-4">
-              <span>📍 Salta, Argentina</span>
-            </div>
-          </div>
-
-          <div class="relative">
-            <div class="hero-image aspect-square rounded-2xl overflow-hidden shadow-soft border border-neutral-200 dark:border-neutral-800">
-              <img
-                src="https://www.hendersoncountypublicschoolsnc.org/instructional-technology/files/2019/08/code-1839406_1920-780x481.jpg"
-                class="w-full h-full object-cover"
-                alt="Fernando Daniel Arratia - Desarrollador FullStack"
-              >
-            </div>
-            <div class="float-badge-1 absolute -bottom-4 -left-4 bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-2 shadow-soft">
-              <p class="text-xs font-semibold">🐍 Python · Django</p>
-            </div>
-            <div class="float-badge-2 absolute -top-4 -right-4 bg-white dark:bg-neutral-900 border border-neutral-200 dark:border-neutral-800 rounded-xl px-4 py-2 shadow-soft">
-              <p class="text-xs font-semibold">⚡ +4 años de exp.</p>
-            </div>
+    <main id="contenido">
+      <!-- Hero -->
+      <section id="inicio" class="wrap hero">
+        <div class="hero__text">
+          <h1 class="hero__name">Fernando<br>Arratia</h1>
+          <p class="hero__lead">
+            Desarrollador fullstack. Del lado del servidor trabajo sobre todo con
+            Laravel y PostgreSQL; del lado del cliente, con Vue, React o Angular.
+          </p>
+          <p class="hero__body">
+            Desde 2021 hice sistemas para organismos públicos y empresas de Argentina, Brasil,
+            Chile, México y Perú. Tengo experiencia en facturación electrónica ante ARCA, firma
+            digital de documentos e integración de pasarelas de pago.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="mailto:danjel2014@gmail.com">Escribirme</a>
+            <a class="btn btn--line" href="#experiencia">Ver experiencia</a>
           </div>
         </div>
-      </div>
-    </section>
+        <HeroGraph />
+      </section>
 
-    <!-- Sobre mí -->
-    <section id="sobre-mi" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-20">
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="md:col-span-1 reveal">
-          <h2 class="text-2xl font-bold">Sobre mí</h2>
-          <div class="mt-6 grid gap-3">
-            <div class="stat-card">
-              <span class="stat-number">+4</span>
-              <span class="stat-label">Años de experiencia</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-number">3+</span>
-              <span class="stat-label">Países</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-number">10+</span>
-              <span class="stat-label">Proyectos entregados</span>
-            </div>
-          </div>
+      <!-- Experiencia -->
+      <section id="experiencia" class="wrap block">
+        <div class="block__head">
+          <h2>Experiencia</h2>
+          <p>Ocho equipos desde abril de 2021, casi todos remotos.</p>
         </div>
-        <div class="md:col-span-2 reveal reveal-delay-2">
-          <div class="prose prose-neutral max-w-none dark:prose-invert">
-            <p class="text-lg leading-relaxed">Desarrollador FullStack con experiencia en ecosistemas Vue, React, Angular y Python/Django. Me integro rápido a equipos, cuido la calidad del código, y priorizo la comunicación con las áreas de negocio.</p>
-            <p class="mt-4 text-neutral-600 dark:text-neutral-400">He colaborado en proyectos gubernamentales y privados para Argentina, Chile y México, abarcando desde sistemas de autogestión hasta plataformas de salud digital.</p>
-          </div>
-        </div>
-      </div>
-    </section>
 
-    <!-- Experiencia -->
-    <section id="experiencia" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-20">
-      <div class="flex items-end justify-between reveal">
-        <h2 class="text-2xl font-bold">Experiencia</h2>
-        <span class="text-sm text-neutral-500">Abr 2021 – Actual</span>
-      </div>
-
-      <!-- Primeras entradas (siempre visibles) -->
-      <div class="mt-8 grid md:grid-cols-2 gap-6">
-        <article class="experience-card reveal reveal-delay-1">
-          <header class="flex items-start justify-between gap-4">
+        <ol class="ledger">
+          <li v-for="job in visibleJobs" :key="job.company" class="ledger__row">
+            <p class="ledger__date">{{ job.dates }}</p>
             <div>
-              <h3 class="font-semibold text-lg">ZonaChamba – Argentina, Salta</h3>
-              <p class="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">Part Time · Actual</p>
-            </div>
-            <span class="badge-role shrink-0">FrontEnd</span>
-          </header>
-          <p class="mt-2 text-sm text-neutral-600 dark:text-neutral-300">Traspaso de app Android/iOS a web con Angular 17 e integración de API SupaBase.</p>
-          <ul class="mt-3 space-y-2 text-sm list-disc ml-5">
-            <li>Replicación de toda la funcionalidad nativa en versión web responsive.</li>
-            <li>Integración de API SupaBase para autenticación y gestión de datos.</li>
-            <li>Angular 17 por la complejidad de componentes y manejo de estado.</li>
-          </ul>
-        </article>
-
-        <article class="experience-card reveal reveal-delay-2">
-          <header class="flex items-start justify-between gap-4">
-            <div>
-              <h3 class="font-semibold text-lg">Megainnova – Chile</h3>
-              <p class="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">Remoto · Nov 2024 – 2025</p>
-            </div>
-            <span class="badge-role shrink-0">FullStack</span>
-          </header>
-          <p class="mt-2 text-sm text-neutral-600 dark:text-neutral-300">Módulos para ERP de firma digital de documentos (SECHE-Perú). Stack PHP 7.4 + SQL Server.</p>
-          <ul class="mt-3 space-y-2 text-sm list-disc ml-5">
-            <li>Integración de la API de firma digital <b>Rubrika</b>.</li>
-            <li>Flujos de firma remota, presencial y temporal.</li>
-            <li>Código orientado a objetos siguiendo lineamiento existente de la empresa.</li>
-          </ul>
-        </article>
-
-        <!-- UltraSoftGaming – card destacado -->
-        <article class="experience-card reveal reveal-delay-3 md:col-span-2 experience-card--featured">
-          <header class="flex items-start justify-between gap-4 flex-wrap">
-            <div>
-              <div class="flex items-center gap-2 flex-wrap">
-                <h3 class="font-semibold text-lg">UltraSoftGaming – Argentina, Buenos Aires</h3>
-                <span class="badge-featured">FullTime</span>
-              </div>
-              <p class="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">Ene 2024 – May 2026 · PHP 7.8 · ReactJS · Resend</p>
-            </div>
-            <span class="badge-role shrink-0">FullStack</span>
-          </header>
-          <p class="mt-3 text-sm text-neutral-600 dark:text-neutral-300">Desarrollo de plataforma de casino online: módulos de administración y perfil de usuario.</p>
-          <div class="mt-4 grid sm:grid-cols-2 gap-4">
-            <div>
-              <p class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-2">Sección Administración</p>
-              <ul class="space-y-1.5 text-sm list-disc ml-5">
-                <li>Personalización de emails (bienvenida, registro, anuncios).</li>
-                <li>Personalización de promociones.</li>
-                <li>Mantenedor de mensajes para usuarios.</li>
-                <li>Mantenedor de popups con anuncios.</li>
+              <h3 class="ledger__company">
+                {{ job.company }}
+                <span class="ledger__where">{{ job.where }}</span>
+              </h3>
+              <p class="ledger__role">{{ job.role }}</p>
+              <p class="ledger__summary">{{ job.summary }}</p>
+              <ul class="ledger__points">
+                <li v-for="p in job.points" :key="p">{{ p }}</li>
               </ul>
+              <p v-if="job.stack" class="ledger__stack">{{ job.stack }}</p>
             </div>
-            <div>
-              <p class="text-xs font-semibold uppercase tracking-wide text-neutral-400 mb-2">Sección Perfil de Usuario</p>
-              <ul class="space-y-1.5 text-sm list-disc ml-5">
-                <li>Estado de cuenta: bonos y rollover.</li>
-                <li>Mensajería y Support live.</li>
-                <li>Métodos de pago y Retiros.</li>
-                <li>Verificación de usuario.</li>
-                <li>Integración GoogleAuth y Resend (email).</li>
-                <li>Movimientos, FreeSpin, Bonos disponibles.</li>
-                <li>Términos y condiciones.</li>
-              </ul>
-            </div>
-          </div>
-        </article>
-      </div>
+          </li>
+        </ol>
 
-      <!-- Experiencia adicional (toggle) -->
-      <div class="exp-extra" :class="{ 'exp-extra--open': showAllExp }">
-        <div class="mt-4 grid md:grid-cols-2 gap-6">
-          <article class="experience-card md:col-span-2">
-            <header class="flex items-start justify-between gap-4">
-              <div>
-                <h3 class="font-semibold text-lg">Sistemas Activos CL – Chile</h3>
-                <p class="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">Remoto · Nov 2023 – 2024</p>
-              </div>
-              <span class="badge-role shrink-0">FullStack</span>
-            </header>
-            <p class="mt-2 text-sm text-neutral-600 dark:text-neutral-300">Desarrollo y mantenimiento con Python & Django, Vue 3, Laravel 10, PHP 8, AdonisJS y PostgreSQL.</p>
-            <ul class="mt-3 space-y-1.5 text-sm list-disc ml-5 columns-2 gap-6">
-              <li>Portal <b>Chile Atiende</b>: módulo "Conectados" (Vue 3 + Vuex, BackOffice Laravel).</li>
-              <li><b>Superintendencia de Autoexclusión</b>: modificaciones de flujo y queries PostgreSQL (AdonisJS, Vue 2).</li>
-              <li><b>Apoyo a Víctimas</b>: módulo de expedientes (PHP 7.5 + jQuery, SQL Server).</li>
-              <li><b>SUBDERE</b>: validaciones en formularios (PHP 5.2, SQL Server).</li>
-              <li><b>JUNJI</b>: sistema desde cero (Angular 17 + Spring Boot 3.2), SSO y Angular Material.</li>
-            </ul>
-          </article>
-          <article class="experience-card">
-            <header class="flex items-start justify-between gap-4">
-              <div>
-                <h3 class="font-semibold text-lg">DiSaludClinic – México</h3>
-                <p class="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">Remoto · Ene 2023 – Ago 2023</p>
-              </div>
-              <span class="badge-role shrink-0">FrontEnd</span>
-            </header>
-            <p class="mt-2 text-sm text-neutral-600 dark:text-neutral-300">Dashboard de gestión con React 18 y TailwindCSS. Integración con Firebase y Express.</p>
-            <ul class="mt-3 space-y-2 text-sm list-disc ml-5">
-              <li>Implementación de TailwindCSS y experiencia de usuario accesible.</li>
-              <li>Gestión de productos, usuarios, promociones, galería e informes.</li>
-              <li>Control de versiones con GitHub.</li>
-            </ul>
-          </article>
-
-          <article class="experience-card">
-            <header class="flex items-start justify-between gap-4">
-              <div>
-                <h3 class="font-semibold text-lg">MiClinicaMedica – Corrientes</h3>
-                <p class="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">Remoto · May 2021 – 2023</p>
-              </div>
-              <span class="badge-role shrink-0">FrontEnd</span>
-            </header>
-            <ul class="mt-3 space-y-2 text-sm list-disc ml-5">
-              <li>Búsqueda por DNI y descarga de credenciales PDF (Zenrise API).</li>
-              <li>Automatización de tareas con NestJS para reportes mensuales.</li>
-              <li>Panel admin con roles/permisos y gráficos ChartJS.</li>
-              <li>Uso de Docker y GitLab para despliegues.</li>
-            </ul>
-          </article>
-
-          <article class="experience-card">
-            <header class="flex items-start justify-between gap-4">
-              <div>
-                <h3 class="font-semibold text-lg">DGFTAM – Salta (SIAC)</h3>
-                <p class="text-xs text-neutral-500 dark:text-neutral-400 mt-0.5">Presencial · Abr 2021 – Jun 2023</p>
-              </div>
-              <span class="badge-role shrink-0">FrontEnd</span>
-            </header>
-            <ul class="mt-3 space-y-2 text-sm list-disc ml-5">
-              <li>Funcionalidades del sistema de autogestión <b>SIAC</b>.</li>
-              <li>Módulo de roles y permisos con Spatie (Laravel + Vue 2).</li>
-              <li>Paneles de usuario/administrador y pago múltiple (MacroClick).</li>
-              <li>Docker, PostgreSQL y Oracle (API).</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-
-      <!-- Botón toggle -->
-      <div class="mt-8 flex justify-center">
-        <button @click="showAllExp = !showAllExp" class="btn-toggle-exp">
-          <span>{{ showAllExp ? 'Ocultar' : 'Ver más experiencia' }}</span>
-          <svg
-            xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"
-            class="w-4 h-4 transition-transform duration-300"
-            :class="{ 'rotate-180': showAllExp }"
-          >
-            <path fill-rule="evenodd" d="M5.22 8.22a.75.75 0 0 1 1.06 0L10 11.94l3.72-3.72a.75.75 0 1 1 1.06 1.06l-4.25 4.25a.75.75 0 0 1-1.06 0L5.22 9.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"/>
-          </svg>
+        <button
+          class="btn btn--line ledger__toggle"
+          :aria-expanded="showAll"
+          @click="showAll = !showAll"
+        >
+          {{ showAll ? 'Mostrar menos' : `Ver los ${olderCount} trabajos anteriores` }}
         </button>
-      </div>
-    </section>
+      </section>
 
-    <!-- Proyectos destacados -->
-    <section id="proyectos" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-20">
-      <div class="flex items-end justify-between reveal">
-        <h2 class="text-2xl font-bold">Proyectos destacados</h2>
-        <a href="#contacto" class="text-sm text-brand-700 dark:text-brand-300 hover:underline">¿Colaboramos?</a>
-      </div>
-      <div class="mt-8 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        <a href="https://www.chileatiende.gob.cl/" target="_blank" class="project-card reveal reveal-delay-1">
-          <div class="aspect-video bg-gradient-to-tr from-blue-600/20 to-blue-900/20 flex items-center justify-center">
-            <span class="text-sm text-neutral-600 dark:text-neutral-400 font-medium">Chile Atiende – "Conectados"</span>
-          </div>
-          <div class="p-4">
-            <h3 class="font-semibold transition-colors duration-200">Portal Chile Atiende</h3>
-            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-300">Vue 3 · Vuex · Laravel 10</p>
-          </div>
-        </a>
-        <a href="https://junji.cl/postulaciones/" target="_blank" class="project-card reveal reveal-delay-2">
-          <div class="aspect-video bg-gradient-to-tr from-purple-600/20 to-purple-900/20 flex items-center justify-center">
-            <span class="text-sm text-neutral-600 dark:text-neutral-400 font-medium">JUNJI – SSO + Material</span>
-          </div>
-          <div class="p-4">
-            <h3 class="font-semibold transition-colors duration-200">JUNJI Gestión de Jardines</h3>
-            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-300">Angular 17 · Spring Boot 3.2</p>
-          </div>
-        </a>
-        <a href="https://rentas.dgrmsalta.gov.ar/#/automotores/emision-boletas/multas" target="_blank" class="project-card reveal reveal-delay-3">
-          <div class="aspect-video bg-gradient-to-tr from-green-600/20 to-green-900/20 flex items-center justify-center">
-            <span class="text-sm text-neutral-600 dark:text-neutral-400 font-medium">SIAC – Pago múltiple</span>
-          </div>
-          <div class="p-4">
-            <h3 class="font-semibold transition-colors duration-200">SIAC Autogestión</h3>
-            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-300">Laravel 7.5 · Vue 2 · Spatie</p>
-          </div>
-        </a>
-        <a href="https://zonachamba.com/" target="_blank" class="project-card reveal reveal-delay-4">
-          <div class="aspect-video bg-gradient-to-tr from-orange-600/20 to-orange-900/20 flex items-center justify-center">
-            <span class="text-sm text-neutral-600 dark:text-neutral-400 font-medium">ZonaChamba</span>
-          </div>
-          <div class="p-4">
-            <h3 class="font-semibold transition-colors duration-200">ZonaChamba</h3>
-            <p class="mt-1 text-sm text-neutral-600 dark:text-neutral-300">Angular 17 · SupaBase</p>
-          </div>
-        </a>
-      </div>
-    </section>
+      <!-- Proyectos públicos -->
+      <section id="proyectos" class="wrap block">
+        <div class="block__head">
+          <h2>Proyectos que se pueden visitar</h2>
+          <p>Sitios en producción donde trabajé. El código es privado de cada cliente.</p>
+        </div>
+        <ul class="links">
+          <li v-for="p in projects" :key="p.name">
+            <a :href="p.url" target="_blank" rel="noopener">
+              <span class="links__name">{{ p.name }}</span>
+              <span class="links__what">{{ p.what }}</span>
+            </a>
+          </li>
+        </ul>
+      </section>
 
-    <!-- Habilidades -->
-    <section id="habilidades" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-20">
-      <h2 class="text-2xl font-bold reveal">Habilidades</h2>
-      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
-        <div class="skill-card reveal reveal-delay-1">
-          <div class="flex items-center gap-2 mb-4">
-            <span class="skill-icon skill-icon-blue">🎨</span>
-            <h3 class="font-semibold">Frontend</h3>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="skill-tag skill-tag-blue">Vue 2/3</span>
-            <span class="skill-tag skill-tag-blue">React 18</span>
-            <span class="skill-tag skill-tag-blue">Angular 17</span>
-            <span class="skill-tag skill-tag-blue">TailwindCSS</span>
-            <span class="skill-tag skill-tag-blue">Quasar</span>
-          </div>
+      <!-- Stack -->
+      <section id="stack" class="wrap block">
+        <div class="block__head">
+          <h2>Stack</h2>
+          <p>Lo que usé en proyectos reales.</p>
         </div>
-        <div class="skill-card reveal reveal-delay-2">
-          <div class="flex items-center gap-2 mb-4">
-            <span class="skill-icon skill-icon-green">⚙️</span>
-            <h3 class="font-semibold">Backend</h3>
+        <dl class="stack">
+          <div v-for="s in stack" :key="s.area" class="stack__row">
+            <dt>{{ s.area }}</dt>
+            <dd>{{ s.tools }}</dd>
+            <dd class="stack__level">{{ s.level }}</dd>
           </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="skill-tag skill-tag-green">Laravel</span>
-            <span class="skill-tag skill-tag-green">NestJS</span>
-            <span class="skill-tag skill-tag-green">AdonisJS</span>
-            <span class="skill-tag skill-tag-green">Spring Boot</span>
-            <span class="skill-tag skill-tag-green">Python 3</span>
-            <span class="skill-tag skill-tag-green">Django</span>
-            <span class="skill-tag skill-tag-green">Django REST</span>
-          </div>
-        </div>
-        <div class="skill-card reveal reveal-delay-3">
-          <div class="flex items-center gap-2 mb-4">
-            <span class="skill-icon skill-icon-pink">🗄️</span>
-            <h3 class="font-semibold">Datos & DevOps</h3>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="skill-tag skill-tag-pink">PostgreSQL</span>
-            <span class="skill-tag skill-tag-pink">MySQL</span>
-            <span class="skill-tag skill-tag-pink">SQL Server</span>
-            <span class="skill-tag skill-tag-pink">Docker</span>
-            <span class="skill-tag skill-tag-pink">Nginx</span>
-          </div>
-        </div>
-        <div class="skill-card reveal reveal-delay-4">
-          <div class="flex items-center gap-2 mb-4">
-            <span class="skill-icon skill-icon-amber">🔧</span>
-            <h3 class="font-semibold">Herramientas</h3>
-          </div>
-          <div class="flex flex-wrap gap-2">
-            <span class="skill-tag skill-tag-amber">GitHub</span>
-            <span class="skill-tag skill-tag-amber">GitLab</span>
-            <span class="skill-tag skill-tag-amber">ChartJS</span>
-            <span class="skill-tag skill-tag-amber">Spatie</span>
-          </div>
-        </div>
-      </div>
-    </section>
+        </dl>
+        <p class="stack__note">
+          Inglés B1: leo documentación técnica sin problema, pero no trabajé en equipos de habla inglesa.
+        </p>
+      </section>
 
-    <!-- Contacto -->
-    <section id="contacto" class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-20">
-      <div class="grid md:grid-cols-3 gap-8">
-        <div class="reveal">
-          <h2 class="text-2xl font-bold">Contacto</h2>
-          <p class="mt-2 text-neutral-600 dark:text-neutral-300">¿Te interesa colaborar? Escríbeme y coordinamos una llamada.</p>
-        </div>
-        <form class="md:col-span-2 grid gap-4 reveal reveal-delay-2">
-          <div class="grid sm:grid-cols-2 gap-4">
-            <input type="text" placeholder="Nombre" class="form-input" required>
-            <input type="email" placeholder="Email" class="form-input" required>
-          </div>
-          <input type="text" placeholder="Asunto" class="form-input" required>
-          <textarea rows="5" placeholder="Mensaje" class="form-input resize-none" required></textarea>
-          <div class="flex items-center gap-3">
-            <button type="submit" class="btn-primary">Enviar</button>
-            <a href="mailto:danjel2014@gmail.com" class="text-sm hover:underline">o envía un correo</a>
-          </div>
-        </form>
-      </div>
-    </section>
+      <!-- Contacto -->
+      <section id="contacto" class="wrap block contact">
+        <h2>Contacto</h2>
+        <p class="contact__text">
+          Si tenés un proyecto o un puesto que encaje con esto, escribime.
+        </p>
+        <a class="contact__mail" href="mailto:danjel2014@gmail.com">danjel2014@gmail.com</a>
+        <p class="contact__meta">Salta, Argentina. Analista de Sistemas, Instituto Superior del Milagro (2018–2021).</p>
+      </section>
+    </main>
 
-    <!-- Footer -->
-    <footer class="border-t border-neutral-200 dark:border-neutral-800">
-      <div class="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-neutral-500">
-        <p>© {{ year }} Fernando Daniel Arratia. Hecho con Vue 3 + Tailwind CSS.</p>
-        <div class="flex items-center gap-4">
-          <a href="#inicio" class="hover:text-brand-600 transition-colors">Arriba ↑</a>
-        </div>
-      </div>
+    <footer class="wrap foot">
+      <p>© {{ year }} Fernando Daniel Arratia</p>
+      <a href="#inicio">Volver arriba</a>
     </footer>
   </div>
 </template>
 
 <script setup>
-import { ref, onMounted } from "vue"
+import { ref, computed, defineAsyncComponent } from 'vue'
+
+// three.js va en un chunk aparte: el texto del hero carga primero
+const HeroGraph = defineAsyncComponent(() => import('@/components/HeroGraph.vue'))
 
 const year = new Date().getFullYear()
+const showAll = ref(false)
 
-// ── Typing effect ──────────────────────────────────────────────────────────────
-const texts = [
-  "Desarrollador FullStack",
-  "Vue · React · Angular",
-  "Python · Django · DRF",
-  "NestJS · Laravel · APIs"
+const jobs = [
+  {
+    company: 'SGBR Sistemas',
+    where: 'Brasil, remoto',
+    role: 'Desarrollador backend',
+    dates: 'ene 2026 – dic 2026',
+    summary: 'API de facturación electrónica ante ARCA (ex AFIP), integrada al ERP SG Master.',
+    points: [
+      'Emisión de facturas y notas de crédito y débito, de a una o por lote, con obtención del CAE.',
+      'Integración SOAP con WSAA (certificado y firma CMS/PKCS#7), WSFEv1 y Padrón para consultar datos por CUIT.',
+      'Numeración según ambiente (homologación o producción), bloqueo de emisiones duplicadas por venta y auditoría de cada pedido.',
+      'Capas con DTOs, servicios, repositorios y enums tipados, alineadas con la API SIFEN de Paraguay de la misma empresa. Documentación en español y portugués.',
+    ],
+    stack: 'PHP 8.5, Laravel 12, PostgreSQL, SOAP, Docker',
+  },
+  {
+    company: 'UltraSoftGaming',
+    where: 'Buenos Aires',
+    role: 'Desarrollador fullstack, full time',
+    dates: 'ene 2024 – may 2026',
+    summary: 'Módulos de administración y de perfil de usuario para un casino online.',
+    points: [
+      'Administración: emails transaccionales editables, promociones, mensajes a usuarios y popups de anuncios.',
+      'Perfil: estado de cuenta con bonos y rollover, métodos de pago, retiros, verificación de identidad y soporte en vivo.',
+      'Login con Google y emails de registro y recuperación de cuenta con Resend.',
+    ],
+    stack: 'PHP 7, React, Resend',
+  },
+  {
+    company: 'Megainnova',
+    where: 'Chile, remoto',
+    role: 'Desarrollador fullstack',
+    dates: 'nov 2024 – 2025',
+    summary: 'Módulos para un ERP de firma digital de documentos de SECHE (Perú).',
+    points: [
+      'Integración de la API de firma digital Rubrika en el flujo documental.',
+      'Flujos de firma remota, presencial y temporal, respetando la arquitectura orientada a objetos que ya tenía la empresa.',
+    ],
+    stack: 'PHP 7.4, SQL Server',
+  },
+  {
+    company: 'Sistemas Activos CL',
+    where: 'Chile, remoto',
+    role: 'Desarrollador frontend',
+    dates: 'nov 2023 – 2024',
+    summary: 'Desarrollo y mantenimiento de sistemas para organismos públicos chilenos.',
+    points: [
+      'ChileAtiende: módulo "Conectados" con Vue 3 y backoffice en Laravel.',
+      'JUNJI: sistema nuevo con Angular 17 y Spring Boot, con SSO.',
+      'Superintendencia de Autoexclusión: cambios de flujo y optimización de consultas en PostgreSQL.',
+      'Apoyo a Víctimas y SUBDERE: módulo de expedientes y validaciones de formularios con PHP y SQL Server.',
+    ],
+    stack: 'Vue 3, Angular 17, Laravel 10, AdonisJS, Django, PostgreSQL',
+  },
+  {
+    company: 'ZonaChamba',
+    where: 'Salta',
+    role: 'Desarrollador frontend, part time',
+    dates: 'ene 2023 – dic 2025',
+    summary: 'Pasé la app móvil (Android e iOS) a una versión web con la misma funcionalidad.',
+    points: [
+      'Elegimos Angular 17 por la cantidad de componentes y el volumen de datos.',
+      'Integración con Supabase para autenticación y datos.',
+    ],
+    stack: 'Angular 17, Supabase',
+  },
+  {
+    company: 'DiSaludClinic',
+    where: 'México, remoto',
+    role: 'Desarrollador frontend',
+    dates: 'ene 2023 – ago 2023',
+    summary: 'Dashboard de gestión clínica.',
+    points: [
+      'Migración de estilos a Tailwind y mejoras de usabilidad en React 18.',
+      'Integración con Firebase y un backend en Express.',
+    ],
+    stack: 'React 18, Tailwind, Firebase, Express',
+  },
+  {
+    company: 'MiClinicaMedica',
+    where: 'Corrientes, remoto',
+    role: 'Desarrollador frontend',
+    dates: 'may 2021 – 2023',
+    summary: 'Consulta y descarga de credenciales en PDF, y panel de administración.',
+    points: [
+      'Tareas automáticas con NestJS para reportes.',
+      'Panel con roles y permisos y gráficos con Chart.js. Despliegues con Docker y GitLab.',
+    ],
+    stack: 'NestJS, Chart.js, Docker, GitLab',
+  },
+  {
+    company: 'DGFTAM',
+    where: 'Salta, presencial',
+    role: 'Desarrollador frontend',
+    dates: 'abr 2021 – jun 2023',
+    summary: 'Funcionalidades del sistema de autogestión SIAC.',
+    points: [
+      'Roles y permisos con Spatie, paneles de usuario y de administrador.',
+      'Pago de varias deudas en una sola operación con la pasarela MacroClick.',
+    ],
+    stack: 'Laravel, Vue 2, PostgreSQL, Oracle (API), Docker',
+  },
 ]
-const displayedText = ref("")
-const showAllExp = ref(false)
-let textIndex = 0
-let charIndex = 0
-let isDeleting = false
 
-const typeEffect = () => {
-  const current = texts[textIndex]
-  if (!isDeleting) {
-    displayedText.value = current.slice(0, charIndex + 1)
-    charIndex++
-    if (charIndex === current.length) {
-      isDeleting = true
-      setTimeout(typeEffect, 1800)
-      return
-    }
-  } else {
-    displayedText.value = current.slice(0, charIndex - 1)
-    charIndex--
-    if (charIndex === 0) {
-      isDeleting = false
-      textIndex = (textIndex + 1) % texts.length
-    }
-  }
-  setTimeout(typeEffect, isDeleting ? 40 : 90)
-}
+const FIRST = 4
+const olderCount = jobs.length - FIRST
+const visibleJobs = computed(() => (showAll.value ? jobs : jobs.slice(0, FIRST)))
 
-// ── Scroll reveal ──────────────────────────────────────────────────────────────
-const initScrollReveal = () => {
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add("is-visible")
-        }
-      })
-    },
-    { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
-  )
-  document.querySelectorAll(".reveal").forEach(el => observer.observe(el))
-}
+const projects = [
+  { name: 'ChileAtiende', what: 'Módulo "Conectados" en Vue 3 y Laravel', url: 'https://www.chileatiende.gob.cl/' },
+  { name: 'JUNJI Postulaciones', what: 'Angular 17, Spring Boot y SSO', url: 'https://junji.cl/postulaciones/' },
+  { name: 'SIAC, Rentas Salta', what: 'Pago múltiple con MacroClick', url: 'https://rentas.dgrmsalta.gov.ar/#/automotores/emision-boletas/multas' },
+  { name: 'ZonaChamba', what: 'Versión web de la app, Angular y Supabase', url: 'https://zonachamba.com/' },
+]
 
-// ── Theme ──────────────────────────────────────────────────────────────────────
-const storageKey = "theme"
-const theme = ref("light")
+const stack = [
+  { area: 'Backend', tools: 'Laravel 7 a 12, NestJS, AdonisJS, Spring Boot', level: '4+ años' },
+  { area: 'Lenguajes', tools: 'PHP 7.4 a 8.5, JavaScript, TypeScript', level: '4+ años' },
+  { area: 'Frontend', tools: 'Vue 2 y 3, React 18, Angular 17, Quasar, Tailwind', level: '3+ años' },
+  { area: 'Bases de datos', tools: 'PostgreSQL, MySQL, SQL Server, Oracle (vía API)', level: '4+ años' },
+  { area: 'Integraciones', tools: 'REST y SOAP, ARCA (WSAA, WSFEv1, Padrón), Rubrika, MacroClick, Resend, Google Auth, Supabase', level: '4+ años' },
+  { area: 'Infraestructura', tools: 'Docker, Nginx, Certbot, Ubuntu, GitHub, GitLab', level: '3+ años' },
+  { area: 'IA aplicada', tools: 'Claude, ChatGPT y DeepSeek para generar código y automatizar tareas', level: '2+ años' },
+]
 
-const setTheme = (mode) => {
-  theme.value = mode
-  if (mode === "dark") document.documentElement.classList.add("dark")
-  else document.documentElement.classList.remove("dark")
-  localStorage.setItem(storageKey, mode)
-}
-
-onMounted(() => {
-  const saved = localStorage.getItem(storageKey)
-  if (saved) setTheme(saved)
-  else if (window.matchMedia("(prefers-color-scheme: dark)").matches) setTheme("dark")
-  else setTheme("light")
-
-  setTimeout(typeEffect, 600)
-  initScrollReveal()
-})
 </script>
 
 <style>
+.pf {
+  --paper: #edefea;
+  --surface: #f7f8f5;
+  --ink: #172033;
+  --muted: #5a6372;
+  --rule: #c8cdc4;
+  --accent: #2c46b8;
+  --ok: #1f7a4d;
+  --code-bg: #172033;
+  --code-ink: #dfe4ee;
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Schibsted Grotesk', ui-sans-serif, system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+@media (prefers-color-scheme: dark) {
+  .pf {
+    --paper: #141a26;
+    --surface: #1b2232;
+    --ink: #e6e9ef;
+    --muted: #9aa3b2;
+    --rule: #2c3547;
+    --accent: #8ea2ff;
+    --ok: #5fcf98;
+    --code-bg: #0e131d;
+    --code-ink: #d6dceb;
+  }
+}
+
 html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 
-/* ── Animated blobs ───────────────────────────────────────────────────────── */
-.blob {
-  position: absolute;
-  border-radius: 50%;
-  filter: blur(90px);
-  opacity: 0.13;
-  pointer-events: none;
-}
-.blob-1 {
-  width: 600px; height: 600px;
-  background: radial-gradient(circle, #2563eb, #7c3aed);
-  top: -150px; right: -80px;
-  animation: blob1 9s ease-in-out infinite;
-}
-.blob-2 {
-  width: 450px; height: 450px;
-  background: radial-gradient(circle, #0ea5e9, #2563eb);
-  bottom: -80px; left: -100px;
-  animation: blob2 11s ease-in-out infinite;
-}
-.blob-3 {
-  width: 320px; height: 320px;
-  background: radial-gradient(circle, #7c3aed, #ec4899);
-  top: 45%; left: 42%;
-  animation: blob3 7s ease-in-out infinite;
-}
-@keyframes blob1 {
-  0%,100% { transform: translate(0,0) scale(1); }
-  33%      { transform: translate(-25px,20px) scale(1.06); }
-  66%      { transform: translate(18px,-18px) scale(0.94); }
-}
-@keyframes blob2 {
-  0%,100% { transform: translate(0,0) scale(1); }
-  33%      { transform: translate(35px,-28px) scale(1.08); }
-  66%      { transform: translate(-18px,18px) scale(0.93); }
-}
-@keyframes blob3 {
-  0%,100% { transform: translate(-50%,-50%) scale(1); }
-  50%      { transform: translate(-50%,-50%) scale(1.18); }
-}
+.pf a { color: inherit; }
+.pf :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
-/* ── Hero animations ──────────────────────────────────────────────────────── */
-.availability-badge {
-  display: inline-flex;
+.wrap { max-width: 72rem; margin-inline: auto; padding-inline: 1.5rem; }
+
+.skip {
+  position: absolute; left: 1rem; top: -3rem;
+  background: var(--ink); color: var(--paper) !important;
+  padding: .5rem .75rem; z-index: 100;
+}
+.skip:focus { top: 1rem; }
+
+/* Nav */
+.nav {
+  position: sticky; top: 0; z-index: 20;
+  background: color-mix(in srgb, var(--paper) 88%, transparent);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--rule);
+}
+.nav__inner { display: flex; align-items: center; justify-content: space-between; height: 3.75rem; }
+.nav__name { font-weight: 700; text-decoration: none; letter-spacing: -0.01em; }
+.nav nav { display: flex; gap: 1.5rem; font-size: .95rem; }
+.nav nav a { text-decoration: none; color: var(--muted); transition: color 150ms ease; }
+.nav nav a:hover { color: var(--ink); }
+@media (max-width: 30rem) { .nav nav { gap: 1rem; font-size: .875rem; } }
+
+/* Hero */
+.hero {
+  display: grid; gap: 3rem;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
   align-items: center;
-  font-size: 0.75rem;
-  font-weight: 600;
-  padding: 4px 14px;
-  border-radius: 9999px;
-  background: rgba(37,99,235,0.1);
-  color: #2563eb;
-  border: 1px solid rgba(37,99,235,0.25);
-  animation: fadeIn 0.5s ease both;
+  padding-block: 5.5rem 6rem;
 }
-.dark .availability-badge {
-  background: rgba(37,99,235,0.15);
-  color: #93c5fd;
-  border-color: rgba(37,99,235,0.3);
-}
+@media (max-width: 56rem) { .hero { grid-template-columns: 1fr; padding-block: 3.5rem 4rem; } }
 
-.text-gradient {
-  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 55%, #0ea5e9 100%);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-}
-
-.hero-title    { animation: slideInLeft 0.8s 0.1s ease both; }
-.hero-subtitle { animation: fadeInUp 0.7s 0.4s ease both; }
-.hero-desc     { animation: fadeInUp 0.7s 0.6s ease both; }
-.hero-actions  { animation: fadeInUp 0.7s 0.8s ease both; }
-.hero-location { animation: fadeIn 0.7s 1s ease both; }
-.hero-image    { animation: fadeIn 0.9s 0.3s ease both, floatUp 4s 1.4s ease-in-out infinite; }
-.float-badge-1 { animation: fadeInUp 0.7s 1.2s ease both, floatUp 4.2s 2s ease-in-out infinite; }
-.float-badge-2 { animation: fadeInUp 0.7s 1.4s ease both, floatUp 3.8s 2.5s ease-in-out infinite; }
-
-@keyframes slideInLeft {
-  from { opacity: 0; transform: translateX(-40px); }
-  to   { opacity: 1; transform: translateX(0); }
-}
-@keyframes fadeInUp {
-  from { opacity: 0; transform: translateY(22px); }
-  to   { opacity: 1; transform: translateY(0); }
-}
-@keyframes fadeIn {
-  from { opacity: 0; }
-  to   { opacity: 1; }
-}
-@keyframes floatUp {
-  0%,100% { transform: translateY(0); }
-  50%      { transform: translateY(-10px); }
-}
-
-/* ── Cursor blink ─────────────────────────────────────────────────────────── */
-@keyframes blink {
-  0%,100% { opacity: 1; }
-  50%      { opacity: 0; }
-}
-.cursor {
-  color: #2563eb;
-  font-weight: 100;
-  animation: blink 0.9s step-end infinite;
-}
-
-/* ── Scroll reveal ────────────────────────────────────────────────────────── */
-.reveal {
-  opacity: 0;
-  transform: translateY(28px);
-  transition: opacity 0.65s ease, transform 0.65s ease;
-}
-.reveal.is-visible { opacity: 1; transform: translateY(0); }
-.reveal-delay-1 { transition-delay: 0.1s; }
-.reveal-delay-2 { transition-delay: 0.2s; }
-.reveal-delay-3 { transition-delay: 0.3s; }
-.reveal-delay-4 { transition-delay: 0.4s; }
-
-/* ── Stat cards ───────────────────────────────────────────────────────────── */
-.stat-card {
-  display: flex;
-  flex-direction: column;
-  padding: 14px 18px;
-  background: white;
-  border: 1px solid #e5e7eb;
-  border-radius: 14px;
-  box-shadow: 0 4px 14px -4px rgba(0,0,0,0.08);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-.stat-card:hover { transform: translateY(-3px); box-shadow: 0 8px 20px -4px rgba(37,99,235,0.15); }
-.dark .stat-card { background: #171717; border-color: #262626; }
-.stat-number {
-  font-size: 1.9rem;
+.hero__name {
+  font-size: clamp(3.5rem, 9vw, 7.25rem);
   font-weight: 800;
-  line-height: 1;
-  background: linear-gradient(135deg, #2563eb, #7c3aed);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
+  line-height: .92;
+  letter-spacing: -0.045em;
+  margin: 0;
 }
-.stat-label { font-size: 0.72rem; color: #6b7280; font-weight: 500; margin-top: 4px; }
+.hero__lead { font-size: 1.3rem; line-height: 1.45; margin: 2rem 0 0; max-width: 34ch; }
+.hero__body { color: var(--muted); margin: 1rem 0 0; max-width: 52ch; }
+.hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
 
-/* ── Experience cards ─────────────────────────────────────────────────────── */
-.experience-card {
-  padding: 24px;
-  background: white;
-  border: 1px solid #e5e7eb;
-  border-radius: 16px;
-  box-shadow: 0 4px 20px -8px rgba(0,0,0,0.1);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+/* Buttons */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  font: inherit; font-size: .95rem; font-weight: 600;
+  padding: .7rem 1.25rem; border-radius: 6px;
+  text-decoration: none; cursor: pointer;
+  transition: transform 140ms var(--ease-out), background-color 150ms ease, border-color 150ms ease;
 }
-.dark .experience-card { background: #171717; border-color: #262626; }
-.experience-card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 14px 32px -8px rgba(37,99,235,0.18);
-}
-.experience-card--featured {
-  border-color: rgba(37,99,235,0.3);
-  background: linear-gradient(135deg, rgba(37,99,235,0.03) 0%, rgba(124,58,237,0.03) 100%);
-}
-.dark .experience-card--featured {
-  border-color: rgba(37,99,235,0.25);
-  background: linear-gradient(135deg, rgba(37,99,235,0.06) 0%, rgba(124,58,237,0.06) 100%);
-}
-.badge-featured {
-  font-size: 0.65rem;
-  padding: 2px 8px;
-  border-radius: 9999px;
-  background: linear-gradient(135deg, #2563eb, #7c3aed);
-  color: white;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-}
-.badge-role {
-  font-size: 0.68rem;
-  padding: 3px 10px;
-  border-radius: 9999px;
-  background: rgba(37,99,235,0.1);
-  color: #1d4ed8;
-  border: 1px solid rgba(37,99,235,0.2);
-  font-weight: 600;
-  white-space: nowrap;
-}
-.dark .badge-role { background: rgba(37,99,235,0.15); color: #93c5fd; border-color: rgba(37,99,235,0.3); }
-
-/* ── Project cards ────────────────────────────────────────────────────────── */
-.project-card {
-  display: block;
-  border-radius: 16px;
-  overflow: hidden;
-  border: 1px solid #e5e7eb;
-  background: white;
-  box-shadow: 0 4px 20px -8px rgba(0,0,0,0.1);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-.dark .project-card { background: #171717; border-color: #262626; }
-.project-card:hover {
-  transform: translateY(-6px) scale(1.01);
-  box-shadow: 0 18px 40px -8px rgba(37,99,235,0.2);
-}
-.project-card:hover h3 { color: #2563eb; }
-
-/* ── Skill cards ──────────────────────────────────────────────────────────── */
-.skill-card {
-  padding: 20px;
-  background: white;
-  border: 1px solid #e5e7eb;
-  border-radius: 16px;
-  box-shadow: 0 4px 20px -8px rgba(0,0,0,0.08);
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-.dark .skill-card { background: #171717; border-color: #262626; }
-.skill-card:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 12px 28px -8px rgba(37,99,235,0.15);
-}
-.skill-icon {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px; height: 34px;
-  border-radius: 8px;
-  font-size: 1.1rem;
-  flex-shrink: 0;
-}
-.skill-icon-blue  { background: #dbeafe; }
-.skill-icon-green { background: #d1fae5; }
-.skill-icon-pink  { background: #fce7f3; }
-.skill-icon-amber { background: #fef3c7; }
-
-.skill-tag {
-  display: inline-block;
-  padding: 3px 10px;
-  border-radius: 9999px;
-  font-weight: 500;
-  font-size: 0.7rem;
-}
-.skill-tag-blue  { background: #dbeafe; color: #1e40af; }
-.skill-tag-green { background: #d1fae5; color: #065f46; }
-.skill-tag-pink  { background: #fce7f3; color: #9d174d; }
-.skill-tag-amber { background: #fef3c7; color: #92400e; }
-.dark .skill-tag-blue  { background: rgba(37,99,235,0.15);  color: #93c5fd; }
-.dark .skill-tag-green { background: rgba(6,95,70,0.2);     color: #6ee7b7; }
-.dark .skill-tag-pink  { background: rgba(157,23,77,0.15);  color: #f9a8d4; }
-.dark .skill-tag-amber { background: rgba(146,64,14,0.2);   color: #fcd34d; }
-
-/* ── Buttons ──────────────────────────────────────────────────────────────── */
-.btn-primary {
-  display: inline-flex;
-  align-items: center;
-  border-radius: 9999px;
-  background: #2563eb;
-  color: white;
-  padding: 10px 22px;
-  font-size: 0.875rem;
-  font-weight: 600;
-  box-shadow: 0 4px 14px -2px rgba(37,99,235,0.4);
-  transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
-}
-.btn-primary:hover {
-  background: #1d4ed8;
-  transform: translateY(-2px);
-  box-shadow: 0 8px 22px -2px rgba(37,99,235,0.5);
-}
-.btn-secondary {
-  display: inline-flex;
-  align-items: center;
-  border-radius: 9999px;
-  border: 1.5px solid #d1d5db;
-  padding: 10px 22px;
-  font-size: 0.875rem;
-  font-weight: 600;
-  transition: border-color 0.2s, color 0.2s, transform 0.2s;
-}
-.dark .btn-secondary { border-color: #3f3f46; }
-.btn-secondary:hover { border-color: #2563eb; color: #2563eb; transform: translateY(-2px); }
-
-/* ── Experience expand/collapse ───────────────────────────────────────────── */
-.exp-extra {
-  overflow: hidden;
-  max-height: 0;
-  transition: max-height 0.55s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.4s ease;
-  opacity: 0;
-}
-.exp-extra--open {
-  max-height: 2000px;
-  opacity: 1;
-}
-.btn-toggle-exp {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 10px 24px;
-  border-radius: 9999px;
-  border: 1.5px solid #e5e7eb;
-  font-size: 0.875rem;
-  font-weight: 600;
-  color: #374151;
-  background: white;
-  cursor: pointer;
-  transition: border-color 0.2s, color 0.2s, background 0.2s, transform 0.2s, box-shadow 0.2s;
-  box-shadow: 0 2px 8px -2px rgba(0,0,0,0.08);
-}
-.dark .btn-toggle-exp {
-  background: #171717;
-  border-color: #3f3f46;
-  color: #e5e7eb;
-}
-.btn-toggle-exp:hover {
-  border-color: #2563eb;
-  color: #2563eb;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px -4px rgba(37,99,235,0.2);
+.btn:active { transform: scale(0.97); }
+.btn--solid { background: var(--ink); color: var(--paper) !important; border: 1px solid var(--ink); }
+.btn--line { background: transparent; color: var(--ink); border: 1px solid var(--rule); }
+@media (hover: hover) and (pointer: fine) {
+  .btn--solid:hover { background: var(--accent); border-color: var(--accent); }
+  .btn--line:hover { border-color: var(--ink); }
 }
 
-/* ── Form ─────────────────────────────────────────────────────────────────── */
-.form-input {
-  width: 100%;
-  border-radius: 12px;
-  border: 1.5px solid #e5e7eb;
-  background: white;
-  padding: 12px 16px;
-  font-size: 0.875rem;
-  font-family: inherit;
-  outline: none;
-  transition: border-color 0.2s, box-shadow 0.2s;
+/* Sections */
+.block { padding-block: 4.5rem; border-top: 1px solid var(--rule); }
+.block__head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .5rem 2rem; margin-bottom: 2.5rem; }
+.block h2 { font-size: clamp(1.75rem, 3.5vw, 2.4rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.1; margin: 0; }
+.block__head p { color: var(--muted); margin: 0; max-width: 46ch; }
+
+/* Ledger */
+.ledger { list-style: none; margin: 0; padding: 0; }
+.ledger__row {
+  display: grid; grid-template-columns: 11rem minmax(0, 1fr); gap: 2rem;
+  padding-block: 2rem; border-top: 1px solid var(--rule);
 }
-.dark .form-input { background: #171717; border-color: #3f3f46; color: #f5f5f5; }
-.form-input:focus { border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37,99,235,0.12); }
-.form-input::placeholder { color: #9ca3af; }
+.ledger__row:first-child { border-top: 0; padding-top: 0; }
+@media (max-width: 40rem) { .ledger__row { grid-template-columns: 1fr; gap: .35rem; } }
+.ledger__date { margin: .2rem 0 0; color: var(--muted); font-size: .95rem; font-variant-numeric: tabular-nums; }
+.ledger__company { margin: 0; font-size: 1.35rem; font-weight: 700; letter-spacing: -0.015em; line-height: 1.3; }
+.ledger__where { font-weight: 400; color: var(--muted); font-size: 1rem; margin-left: .4rem; }
+.ledger__role { margin: .1rem 0 0; color: var(--accent); font-weight: 600; font-size: .95rem; }
+.ledger__summary { margin: .75rem 0 0; max-width: 62ch; }
+.ledger__points { margin: .6rem 0 0; padding-left: 1.1rem; max-width: 68ch; color: var(--muted); }
+.ledger__points li { margin-top: .3rem; }
+.ledger__points li::marker { color: var(--rule); }
+.ledger__stack { margin: .9rem 0 0; font-size: .9rem; color: var(--ink); }
+.ledger__toggle { margin-top: 1rem; }
+
+/* Links */
+.links { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 2.5rem; }
+@media (max-width: 40rem) { .links { grid-template-columns: 1fr; } }
+.links a {
+  display: flex; flex-direction: column; gap: .15rem;
+  padding: 1.1rem 0; border-bottom: 1px solid var(--rule); text-decoration: none;
+}
+.links__name { font-weight: 600; font-size: 1.15rem; text-decoration: underline; text-decoration-color: var(--rule); text-underline-offset: 4px; transition: text-decoration-color 150ms ease; }
+.links__what { color: var(--muted); font-size: .95rem; }
+@media (hover: hover) and (pointer: fine) {
+  .links a:hover .links__name { text-decoration-color: var(--accent); }
+}
+
+/* Stack */
+.stack { margin: 0; }
+.stack__row {
+  display: grid; grid-template-columns: 11rem minmax(0, 1fr) 6rem; gap: 2rem;
+  padding-block: .95rem; border-top: 1px solid var(--rule);
+}
+.stack__row:last-child { border-bottom: 1px solid var(--rule); }
+.stack dt { font-weight: 600; }
+.stack dd { margin: 0; }
+.stack__level { color: var(--muted); text-align: right; font-variant-numeric: tabular-nums; }
+@media (max-width: 40rem) {
+  .stack__row { grid-template-columns: 1fr auto; gap: .1rem 1rem; }
+  .stack dd:not(.stack__level) { grid-column: 1 / -1; grid-row: 2; color: var(--muted); }
+}
+.stack__note { margin: 1.5rem 0 0; color: var(--muted); max-width: 70ch; }
+
+/* Contact */
+.contact__text { color: var(--muted); margin: 1rem 0 0; }
+.contact__mail {
+  display: inline-block; margin-top: 1.25rem;
+  font-size: clamp(1.5rem, 5vw, 3rem); font-weight: 700; letter-spacing: -0.03em;
+  text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px;
+  text-decoration-color: var(--accent);
+  overflow-wrap: anywhere;
+}
+.contact__meta { margin: 1.5rem 0 0; color: var(--muted); font-size: .95rem; }
+
+/* Footer */
+.foot {
+  display: flex; justify-content: space-between; gap: 1rem;
+  padding-block: 2rem 3rem; border-top: 1px solid var(--rule);
+  color: var(--muted); font-size: .9rem;
+}
+.foot p { margin: 0; }
 </style>
